@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "crt-dashboard",
+      "runtimeExecutable": "/Users/tripp/Documents/Coding/Climate Resiliency Tool/.venv/bin/crt",
+      "runtimeArgs": ["dashboard", "--port", "8502"],
+      "port": 8502,
+      "autoPort": false
+    }
+  ]
+}

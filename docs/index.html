@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Climate Resiliency Tool — Portfolio Report</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #1a2028;
+      --text: #e6e8eb;
+      --muted: #8a94a3;
+      --accent: #e85d6a;
+      --accent-soft: rgba(232, 93, 106, 0.15);
+      --border: rgba(255,255,255,0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.55;
+    }
+    header {
+      padding: 2rem 2rem 1rem;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #141a21 0%, #0f1419 100%);
+    }
+    header h1 { margin: 0 0 0.25rem; font-size: 1.7rem; letter-spacing: -0.01em; }
+    header p { margin: 0; color: var(--muted); }
+    main { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+    section { margin-bottom: 2.5rem; }
+    h2 { margin: 0 0 1rem; font-size: 1.2rem; color: var(--text); border-left: 3px solid var(--accent); padding-left: 0.75rem; }
+    h3 { margin: 1.5rem 0 0.5rem; font-size: 1rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+    .metrics-grid {
+      display: grid; gap: 1rem;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    }
+    .metric-card {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 8px; padding: 1rem;
+    }
+    .metric-label { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .metric-value { font-size: 1.4rem; font-weight: 600; margin: 0.3rem 0 0.2rem; letter-spacing: -0.01em; }
+    .metric-sub { color: var(--muted); font-size: 0.8rem; }
+    iframe.map {
+      width: 100%; height: 520px; border: 1px solid var(--border); border-radius: 8px; background: #0a0d11;
+    }
+    table.data-table {
+      width: 100%; border-collapse: collapse; font-size: 0.87rem;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+    }
+    table.data-table th {
+      text-align: left; padding: 0.65rem 0.8rem; background: #222a34;
+      color: var(--muted); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--border);
+    }
+    table.data-table td {
+      padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--border);
+    }
+    table.data-table tr:last-child td { border-bottom: none; }
+    table.data-table tr:hover { background: rgba(255,255,255,0.02); }
+    ul { padding-left: 1.25rem; }
+    ul li { margin: 0.25rem 0; }
+    code { background: rgba(255,255,255,0.07); padding: 0.1rem 0.35rem; border-radius: 3px; font-size: 0.85em; }
+    footer { padding: 1.5rem 2rem 2.5rem; color: var(--muted); font-size: 0.8rem; text-align: center; border-top: 1px solid var(--border); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Climate Resiliency Tool — Portfolio Report</h1>
+    <p>300 sites across 1 company · Generated 2026-04-21</p>
+  </header>
+  <main>
+    <section>
+      <h2>Portfolio metrics</h2>
+      <div class="metrics-grid"><div class="metric-card"><div class="metric-label">Sites</div><div class="metric-value">300</div><div class="metric-sub"></div></div>
+<div class="metric-card"><div class="metric-label">Companies</div><div class="metric-value">1</div><div class="metric-sub"></div></div>
+<div class="metric-card"><div class="metric-label">Total replacement value</div><div class="metric-value">$18,030,710,947</div><div class="metric-sub"></div></div>
+<div class="metric-card"><div class="metric-label">Baseline EAL</div><div class="metric-value">$24,659,659</div><div class="metric-sub">FEMA NRI, tract-level, scaled to site</div></div>
+<div class="metric-card"><div class="metric-label">2050 SSP2-4.5 EAL</div><div class="metric-value">$26,098,135</div><div class="metric-sub">+5.8% vs baseline</div></div>
+<div class="metric-card"><div class="metric-label">2050 SSP5-8.5 EAL</div><div class="metric-value">$26,645,155</div><div class="metric-sub">+8.1% vs baseline</div></div></div>
+    </section>
+
+    <section>
+      <h2>Site map (hover for details)</h2>
+      <iframe class="map" src="map.html" loading="lazy"></iframe>
+    </section>
+
+    <section>
+      <h2>Top sites by expected annual loss</h2>
+      <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Site</th>
+      <th>Company</th>
+      <th>Asset type</th>
+      <th>Replacement value</th>
+      <th>Baseline EAL</th>
+      <th>2050 SSP2-4.5 EAL</th>
+      <th>2050 SSP5-8.5 EAL</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>New Orleans Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$248,751,939</td>
+      <td>$1,860,338</td>
+      <td>$2,013,372</td>
+      <td>$2,024,639</td>
+    </tr>
+    <tr>
+      <td>New Orleans Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$225,461,489</td>
+      <td>$935,494</td>
+      <td>$1,011,490</td>
+      <td>$1,017,077</td>
+    </tr>
+    <tr>
+      <td>New Orleans Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$182,284,419</td>
+      <td>$748,403</td>
+      <td>$818,425</td>
+      <td>$814,528</td>
+    </tr>
+    <tr>
+      <td>St. Louis Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$410,961,462</td>
+      <td>$711,455</td>
+      <td>$790,281</td>
+      <td>$810,415</td>
+    </tr>
+    <tr>
+      <td>Salinas Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$216,241,481</td>
+      <td>$748,719</td>
+      <td>$692,435</td>
+      <td>$712,310</td>
+    </tr>
+    <tr>
+      <td>Pittsburgh Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$296,830,102</td>
+      <td>$546,003</td>
+      <td>$618,099</td>
+      <td>$645,600</td>
+    </tr>
+    <tr>
+      <td>San Francisco Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$197,971,726</td>
+      <td>$600,951</td>
+      <td>$587,813</td>
+      <td>$595,760</td>
+    </tr>
+    <tr>
+      <td>Fresno Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$248,179,444</td>
+      <td>$558,286</td>
+      <td>$501,993</td>
+      <td>$522,232</td>
+    </tr>
+    <tr>
+      <td>Fresno Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$426,765,270</td>
+      <td>$526,103</td>
+      <td>$461,304</td>
+      <td>$486,558</td>
+    </tr>
+    <tr>
+      <td>Memphis Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$300,470,292</td>
+      <td>$440,914</td>
+      <td>$515,151</td>
+      <td>$481,086</td>
+    </tr>
+    <tr>
+      <td>Jacksonville Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$274,333,421</td>
+      <td>$395,173</td>
+      <td>$466,025</td>
+      <td>$450,422</td>
+    </tr>
+    <tr>
+      <td>Des Moines Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$348,612,917</td>
+      <td>$401,029</td>
+      <td>$418,050</td>
+      <td>$443,067</td>
+    </tr>
+    <tr>
+      <td>Mondelez Global Technical Center</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>r_and_d</td>
+      <td>$180,000,000</td>
+      <td>$383,615</td>
+      <td>$391,853</td>
+      <td>$436,523</td>
+    </tr>
+    <tr>
+      <td>Seattle Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$343,160,618</td>
+      <td>$421,598</td>
+      <td>$441,111</td>
+      <td>$430,777</td>
+    </tr>
+    <tr>
+      <td>Minneapolis Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$275,771,116</td>
+      <td>$410,250</td>
+      <td>$429,477</td>
+      <td>$425,591</td>
+    </tr>
+    <tr>
+      <td>Mondelez HQ</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>office</td>
+      <td>$250,000,000</td>
+      <td>$374,646</td>
+      <td>$394,993</td>
+      <td>$402,743</td>
+    </tr>
+    <tr>
+      <td>Atlanta Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$435,226,716</td>
+      <td>$345,999</td>
+      <td>$353,990</td>
+      <td>$389,825</td>
+    </tr>
+    <tr>
+      <td>Orlando Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$155,754,518</td>
+      <td>$306,173</td>
+      <td>$359,808</td>
+      <td>$366,466</td>
+    </tr>
+    <tr>
+      <td>Pittsburgh Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$351,754,146</td>
+      <td>$296,197</td>
+      <td>$329,939</td>
+      <td>$358,945</td>
+    </tr>
+    <tr>
+      <td>Memphis Manufacturing</td>
+      <td>Mondelez International (synthetic)</td>
+      <td>manufacturing</td>
+      <td>$217,443,995</td>
+      <td>$294,545</td>
+      <td>$335,985</td>
+      <td>$322,518</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+
+    <section>
+      <h2>Expected annual loss by peril × horizon</h2>
+      <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Peril</th>
+      <th>Baseline</th>
+      <th>Projected?</th>
+      <th>2050 SSP2-4.5</th>
+      <th>2050 SSP5-8.5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Inland flood</td>
+      <td>$14,573,429</td>
+      <td>yes</td>
+      <td>$15,682,824</td>
+      <td>$16,198,685</td>
+    </tr>
+    <tr>
+      <td>Earthquake</td>
+      <td>$3,603,376</td>
+      <td>held</td>
+      <td>$3,603,376</td>
+      <td>$3,603,376</td>
+    </tr>
+    <tr>
+      <td>Tropical cyclone</td>
+      <td>$2,944,575</td>
+      <td>yes</td>
+      <td>$3,212,067</td>
+      <td>$3,239,092</td>
+    </tr>
+    <tr>
+      <td>Tornado</td>
+      <td>$1,297,774</td>
+      <td>held</td>
+      <td>$1,297,774</td>
+      <td>$1,297,774</td>
+    </tr>
+    <tr>
+      <td>Coastal flood</td>
+      <td>$734,286</td>
+      <td>yes</td>
+      <td>$793,037</td>
+      <td>$797,671</td>
+    </tr>
+    <tr>
+      <td>Wildfire</td>
+      <td>$512,714</td>
+      <td>held</td>
+      <td>$512,714</td>
+      <td>$512,714</td>
+    </tr>
+    <tr>
+      <td>Hail</td>
+      <td>$476,032</td>
+      <td>held</td>
+      <td>$476,032</td>
+      <td>$476,032</td>
+    </tr>
+    <tr>
+      <td>Strong wind</td>
+      <td>$356,244</td>
+      <td>held</td>
+      <td>$356,244</td>
+      <td>$356,244</td>
+    </tr>
+    <tr>
+      <td>Ice storm</td>
+      <td>$103,842</td>
+      <td>held</td>
+      <td>$103,842</td>
+      <td>$103,842</td>
+    </tr>
+    <tr>
+      <td>Lightning</td>
+      <td>$20,339</td>
+      <td>held</td>
+      <td>$20,339</td>
+      <td>$20,339</td>
+    </tr>
+    <tr>
+      <td>Winter weather</td>
+      <td>$18,870</td>
+      <td>held</td>
+      <td>$18,870</td>
+      <td>$18,870</td>
+    </tr>
+    <tr>
+      <td>Landslide</td>
+      <td>$10,735</td>
+      <td>held</td>
+      <td>$10,735</td>
+      <td>$10,735</td>
+    </tr>
+    <tr>
+      <td>Cold wave</td>
+      <td>$4,073</td>
+      <td>held</td>
+      <td>$4,073</td>
+      <td>$4,073</td>
+    </tr>
+    <tr>
+      <td>Heat wave</td>
+      <td>$1,809</td>
+      <td>yes</td>
+      <td>$4,647</td>
+      <td>$4,146</td>
+    </tr>
+    <tr>
+      <td>Tsunami</td>
+      <td>$823</td>
+      <td>held</td>
+      <td>$823</td>
+      <td>$823</td>
+    </tr>
+    <tr>
+      <td>Volcanic</td>
+      <td>$678</td>
+      <td>held</td>
+      <td>$678</td>
+      <td>$678</td>
+    </tr>
+    <tr>
+      <td>Avalanche</td>
+      <td>$62</td>
+      <td>held</td>
+      <td>$62</td>
+      <td>$62</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+
+    <section>
+      <h2>Data sources &amp; method</h2>
+      
+    <h3>FEMA National Risk Index</h3>
+    <ul>
+      <li><strong>Source:</strong> FEMA NRI v1.20 (ArcGIS FeatureServer, census-tract level, ~85,154 tracts)</li>
+      <li><strong>Perils (18):</strong> avalanche, cold_wave, drought, earthquake, flood_coastal, flood_inland, hail, heat_extreme, ice_storm, landslide, lightning, strong_wind, tornado, tropical_cyclone, tsunami, volcanic, wildfire, winter_weather</li>
+      <li><strong>EAL (17 perils):</strong> building-level expected annual loss $/yr
+          scaled to each site by (site replacement value / tract total building value)</li>
+    </ul>
+
+    <h3>NASA NEX-GDDP-CMIP6 (projections)</h3>
+    <ul>
+      <li><strong>Source:</strong> NEX-GDDP-CMIP6 v2.0 bias-corrected, AWS Open Data
+          (<code>s3://nex-gddp-cmip6/</code>)</li>
+      <li><strong>Resolution:</strong> ~25 km (0.25°), daily</li>
+      <li><strong>Models:</strong> GFDL-ESM4, MPI-ESM1-2-LR, ACCESS-CM2</li>
+      <li><strong>Variables:</strong> tasmax, pr</li>
+      <li><strong>Horizons:</strong><ul><li><code>baseline</code> — scenario <code>historical</code>, years 2010–2014</li><li><code>2050_ssp245</code> — scenario <code>ssp245</code>, years 2048–2052</li><li><code>2050_ssp585</code> — scenario <code>ssp585</code>, years 2048–2052</li></ul></li>
+      <li><strong>Pre-aggregation:</strong> yearly indicators averaged per horizon and stored
+          as a ~40 MB Zarr; point lookup at any lat/lon is microseconds</li>
+    </ul>
+
+    <h3>Geocoding</h3>
+    <ul>
+      <li>US Census Bureau Geocoder (free, US-only)</li>
+    </ul>
+
+    <h3>Known limitations</h3>
+    <ul>
+      <li>US-only coverage (FEMA NRI + Census geocoder are US-scoped)</li>
+      <li>Grid resolution ~25 km — not parcel-scale</li>
+      <li>Forward EAL uses a simple ratio-of-indicator method; ratios clipped to [0.3, 5.0]</li>
+      <li>Coastal flood projection does not yet incorporate sea-level rise</li>
+      <li>Earthquake, tornado, hail, etc. held at baseline EAL (not climate-driven)</li>
+      <li>3-model ensemble is modest; real products use 10+ models and 20–30 year windows</li>
+    </ul>
+    
+    </section>
+  </main>
+  <footer>
+    Built with <code>crt</code> — climate resiliency tool. Code: <a href="https://github.com/trippborstel-hub/climate-resiliency-tool">trippborstel-hub/climate-resiliency-tool</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,301 @@
+site_id,name,company,address,lat,lon,asset_type,replacement_value_usd
+MDLZ-HQ-0001,Mondelez HQ,Mondelez International (synthetic),,42.171,-87.845,office,250000000
+MDLZ-RND-0001,Mondelez Global Technical Center,Mondelez International (synthetic),,40.822,-74.372,r_and_d,180000000
+MDLZ-DC-0001,Philadelphia Distribution Warehouse,Mondelez International (synthetic),,40.0718,-75.1399,distribution_warehouse,12193747
+MDLZ-MFG-0001,Salinas Manufacturing,Mondelez International (synthetic),,36.4534,-121.4771,manufacturing,216241481
+MDLZ-DC-0002,Memphis Distribution Warehouse,Mondelez International (synthetic),,35.1142,-90.0506,distribution_warehouse,7717766
+MDLZ-MFG-0002,Memphis Manufacturing,Mondelez International (synthetic),,34.9968,-90.3574,manufacturing,90538134
+MDLZ-MFG-0003,Des Moines Manufacturing,Mondelez International (synthetic),,41.5472,-93.7768,manufacturing,261409340
+MDLZ-DC-0003,East Hanover Distribution Warehouse,Mondelez International (synthetic),,40.7859,-74.0536,distribution_warehouse,30746717
+MDLZ-RND-0001,Des Moines R And D,Mondelez International (synthetic),,41.5674,-93.8499,r_and_d,72804270
+MDLZ-DC-0004,San Antonio Distribution Warehouse,Mondelez International (synthetic),,29.5554,-98.7865,distribution_warehouse,4888179
+MDLZ-DC-0005,Detroit Distribution Warehouse,Mondelez International (synthetic),,42.4344,-83.0052,distribution_warehouse,21641388
+MDLZ-DC-0006,East Hanover Distribution Warehouse,Mondelez International (synthetic),,40.8745,-74.4217,distribution_warehouse,38258868
+MDLZ-BAK-0001,Phoenix Bakery,Mondelez International (synthetic),,33.4788,-111.9214,bakery,36251654
+MDLZ-DC-0007,Fair Lawn Distribution Warehouse,Mondelez International (synthetic),,40.7752,-74.1316,distribution_warehouse,8610194
+MDLZ-DC-0008,Orlando Distribution Warehouse,Mondelez International (synthetic),,28.416,-81.5756,distribution_warehouse,27388783
+MDLZ-DC-0009,Memphis Distribution Warehouse,Mondelez International (synthetic),,34.9324,-89.8784,distribution_warehouse,15288491
+MDLZ-DC-0010,Portland Distribution Warehouse,Mondelez International (synthetic),,45.8022,-122.8226,distribution_warehouse,8808609
+MDLZ-DC-0011,Seattle Distribution Warehouse,Mondelez International (synthetic),,47.4813,-122.4837,distribution_warehouse,15591019
+MDLZ-BAK-0002,Jacksonville Bakery,Mondelez International (synthetic),,30.3161,-81.3917,bakery,41149029
+MDLZ-MFG-0004,Orlando Manufacturing,Mondelez International (synthetic),,28.6004,-81.4662,manufacturing,155754518
+MDLZ-DC-0012,East Hanover Distribution Warehouse,Mondelez International (synthetic),,40.6369,-74.6265,distribution_warehouse,26391805
+MDLZ-OFF-0001,Orlando Office,Mondelez International (synthetic),,28.5952,-81.9025,office,23929665
+MDLZ-DC-0013,Deerfield Distribution Warehouse,Mondelez International (synthetic),,42.1295,-88.1425,distribution_warehouse,11981534
+MDLZ-BAK-0003,East Hanover Bakery,Mondelez International (synthetic),,41.0355,-74.5737,bakery,68301049
+MDLZ-MFG-0005,Fresno Manufacturing,Mondelez International (synthetic),,36.7331,-119.5372,manufacturing,426765270
+MDLZ-MFG-0006,Dallas Manufacturing,Mondelez International (synthetic),,32.6177,-96.9731,manufacturing,86385937
+MDLZ-DC-0014,Kansas City Distribution Warehouse,Mondelez International (synthetic),,38.8474,-94.6641,distribution_warehouse,26034763
+MDLZ-OFF-0002,Deerfield Office,Mondelez International (synthetic),,42.1715,-87.4743,office,18998676
+MDLZ-BAK-0004,Houston Bakery,Mondelez International (synthetic),,30.0475,-95.224,bakery,90213982
+MDLZ-MFG-0007,Chicago Manufacturing,Mondelez International (synthetic),,41.9697,-87.6093,manufacturing,59419192
+MDLZ-OFF-0003,Cleveland Office,Mondelez International (synthetic),,41.385,-81.7433,office,22245583
+MDLZ-DC-0015,Birmingham Distribution Warehouse,Mondelez International (synthetic),,33.5691,-86.8189,distribution_warehouse,8154169
+MDLZ-DC-0016,Orlando Distribution Warehouse,Mondelez International (synthetic),,28.4432,-81.5526,distribution_warehouse,19760147
+MDLZ-DC-0017,Los Angeles Distribution Warehouse,Mondelez International (synthetic),,34.1267,-118.3669,distribution_warehouse,10085844
+MDLZ-BAK-0005,Chicago Bakery,Mondelez International (synthetic),,41.8075,-87.7378,bakery,61926195
+MDLZ-MFG-0008,Memphis Manufacturing,Mondelez International (synthetic),,35.1046,-90.1167,manufacturing,111527548
+MDLZ-OFF-0004,Las Vegas Office,Mondelez International (synthetic),,36.0169,-115.2377,office,36093890
+MDLZ-DC-0018,East Hanover Distribution Warehouse,Mondelez International (synthetic),,40.7308,-74.5625,distribution_warehouse,18662121
+MDLZ-MFG-0009,Grand Rapids Manufacturing,Mondelez International (synthetic),,42.763,-86.1784,manufacturing,102955435
+MDLZ-DC-0019,Sacramento Distribution Warehouse,Mondelez International (synthetic),,38.6604,-121.4929,distribution_warehouse,21822798
+MDLZ-BAK-0006,Minneapolis Bakery,Mondelez International (synthetic),,44.9567,-93.1158,bakery,21436472
+MDLZ-OFF-0005,Birmingham Office,Mondelez International (synthetic),,33.6253,-86.0791,office,62705936
+MDLZ-MFG-0010,Baltimore Manufacturing,Mondelez International (synthetic),,39.5519,-76.7865,manufacturing,106242431
+MDLZ-RND-0002,Minneapolis R And D,Mondelez International (synthetic),,44.9864,-93.0829,r_and_d,112956325
+MDLZ-DC-0020,Atlanta Distribution Warehouse,Mondelez International (synthetic),,33.7841,-84.6033,distribution_warehouse,60000000
+MDLZ-DC-0021,Jacksonville Distribution Warehouse,Mondelez International (synthetic),,30.2015,-81.6789,distribution_warehouse,8764015
+MDLZ-OFF-0006,Baltimore Office,Mondelez International (synthetic),,39.1262,-76.7323,office,64573700
+MDLZ-RND-0003,Louisville R And D,Mondelez International (synthetic),,38.3228,-85.6896,r_and_d,85039552
+MDLZ-DC-0022,Chicago Distribution Warehouse,Mondelez International (synthetic),,41.9601,-87.3846,distribution_warehouse,13896197
+MDLZ-DC-0023,Salinas Distribution Warehouse,Mondelez International (synthetic),,36.7535,-121.6496,distribution_warehouse,36689437
+MDLZ-BAK-0007,Minneapolis Bakery,Mondelez International (synthetic),,44.8192,-93.3871,bakery,68703427
+MDLZ-DC-0024,Memphis Distribution Warehouse,Mondelez International (synthetic),,35.3773,-90.2858,distribution_warehouse,26501779
+MDLZ-DC-0025,Houston Distribution Warehouse,Mondelez International (synthetic),,29.7607,-95.4476,distribution_warehouse,60000000
+MDLZ-BAK-0008,Chicago Bakery,Mondelez International (synthetic),,41.8761,-87.596,bakery,80486320
+MDLZ-MFG-0011,Fresno Manufacturing,Mondelez International (synthetic),,36.8526,-119.9041,manufacturing,248179444
+MDLZ-MFG-0012,Charlotte Manufacturing,Mondelez International (synthetic),,35.0247,-80.5526,manufacturing,147837532
+MDLZ-BAK-0009,Oklahoma City Bakery,Mondelez International (synthetic),,35.3994,-97.235,bakery,64651023
+MDLZ-DC-0026,East Hanover Distribution Warehouse,Mondelez International (synthetic),,40.8775,-74.5226,distribution_warehouse,11028307
+MDLZ-DC-0027,Detroit Distribution Warehouse,Mondelez International (synthetic),,42.3922,-82.7743,distribution_warehouse,3000000
+MDLZ-DC-0028,Salt Lake City Distribution Warehouse,Mondelez International (synthetic),,40.7844,-111.7154,distribution_warehouse,20640472
+MDLZ-DC-0029,Deerfield Distribution Warehouse,Mondelez International (synthetic),,42.1993,-88.1273,distribution_warehouse,12733489
+MDLZ-BAK-0010,St. Louis Bakery,Mondelez International (synthetic),,38.4373,-90.119,bakery,55438906
+MDLZ-DC-0030,San Francisco Distribution Warehouse,Mondelez International (synthetic),,37.502,-122.5262,distribution_warehouse,16947428
+MDLZ-OFF-0007,Houston Office,Mondelez International (synthetic),,29.8228,-95.0828,office,17204217
+MDLZ-MFG-0013,San Francisco Manufacturing,Mondelez International (synthetic),,37.8032,-122.2722,manufacturing,197971726
+MDLZ-BAK-0011,Minneapolis Bakery,Mondelez International (synthetic),,44.6711,-93.3492,bakery,44812515
+MDLZ-BAK-0012,Sacramento Bakery,Mondelez International (synthetic),,38.8527,-121.5484,bakery,123469730
+MDLZ-OFF-0008,Los Angeles Office,Mondelez International (synthetic),,34.091,-117.9174,office,20438526
+MDLZ-MFG-0014,Des Moines Manufacturing,Mondelez International (synthetic),,41.5632,-93.254,manufacturing,348612917
+MDLZ-DC-0031,Memphis Distribution Warehouse,Mondelez International (synthetic),,34.9355,-89.9588,distribution_warehouse,6274122
+MDLZ-DC-0032,Omaha Distribution Warehouse,Mondelez International (synthetic),,41.2616,-95.8907,distribution_warehouse,6617116
+MDLZ-DC-0033,Baltimore Distribution Warehouse,Mondelez International (synthetic),,39.5553,-76.6651,distribution_warehouse,38524003
+MDLZ-MFG-0015,New Orleans Manufacturing,Mondelez International (synthetic),,29.6051,-90.1788,manufacturing,225461489
+MDLZ-DC-0034,Baltimore Distribution Warehouse,Mondelez International (synthetic),,39.2736,-76.6223,distribution_warehouse,19174015
+MDLZ-DC-0035,Grand Rapids Distribution Warehouse,Mondelez International (synthetic),,42.8832,-85.4165,distribution_warehouse,6418362
+MDLZ-BAK-0013,Atlanta Bakery,Mondelez International (synthetic),,33.8789,-84.391,bakery,53242240
+MDLZ-DC-0036,Nashville Distribution Warehouse,Mondelez International (synthetic),,36.1149,-87.1041,distribution_warehouse,11121450
+MDLZ-OFF-0009,Pittsburgh Office,Mondelez International (synthetic),,40.483,-80.0798,office,48982142
+MDLZ-DC-0037,Detroit Distribution Warehouse,Mondelez International (synthetic),,42.2909,-82.8825,distribution_warehouse,8034083
+MDLZ-DC-0038,Richmond Distribution Warehouse,Mondelez International (synthetic),,37.6133,-77.8528,distribution_warehouse,31465212
+MDLZ-DC-0039,San Francisco Distribution Warehouse,Mondelez International (synthetic),,37.6801,-122.5313,distribution_warehouse,24838194
+MDLZ-DC-0040,St. Louis Distribution Warehouse,Mondelez International (synthetic),,38.6273,-90.4536,distribution_warehouse,7928024
+MDLZ-BAK-0014,St. Louis Bakery,Mondelez International (synthetic),,38.6654,-89.9774,bakery,59786897
+MDLZ-DC-0041,Chicago Distribution Warehouse,Mondelez International (synthetic),,41.7933,-87.9138,distribution_warehouse,12105920
+MDLZ-DC-0042,Oklahoma City Distribution Warehouse,Mondelez International (synthetic),,35.4686,-97.8149,distribution_warehouse,14137233
+MDLZ-MFG-0016,Atlanta Manufacturing,Mondelez International (synthetic),,33.7807,-84.7727,manufacturing,188235688
+MDLZ-DC-0043,Minneapolis Distribution Warehouse,Mondelez International (synthetic),,44.9094,-93.3607,distribution_warehouse,7665155
+MDLZ-OFF-0010,Pittsburgh Office,Mondelez International (synthetic),,40.444,-79.6627,office,32697910
+MDLZ-BAK-0015,East Hanover Bakery,Mondelez International (synthetic),,40.7388,-74.3156,bakery,46642483
+MDLZ-OFF-0011,Atlanta Office,Mondelez International (synthetic),,33.7436,-84.2601,office,18835714
+MDLZ-BAK-0016,Boston Bakery,Mondelez International (synthetic),,42.5612,-71.0794,bakery,93848279
+MDLZ-DC-0044,Detroit Distribution Warehouse,Mondelez International (synthetic),,42.2007,-83.4227,distribution_warehouse,12859938
+MDLZ-DC-0045,Salinas Distribution Warehouse,Mondelez International (synthetic),,36.6712,-121.8828,distribution_warehouse,13667017
+MDLZ-DC-0046,Kansas City Distribution Warehouse,Mondelez International (synthetic),,39.3137,-94.8573,distribution_warehouse,11660212
+MDLZ-DC-0047,Chicago Distribution Warehouse,Mondelez International (synthetic),,41.8544,-87.4767,distribution_warehouse,9031062
+MDLZ-MFG-0017,Memphis Manufacturing,Mondelez International (synthetic),,35.1286,-90.157,manufacturing,67855422
+MDLZ-DC-0048,Minneapolis Distribution Warehouse,Mondelez International (synthetic),,44.827,-93.3199,distribution_warehouse,3229411
+MDLZ-OFF-0012,Miami Office,Mondelez International (synthetic),,25.9185,-80.3243,office,10858283
+MDLZ-OFF-0013,Phoenix Office,Mondelez International (synthetic),,33.5886,-112.0671,office,74936701
+MDLZ-DC-0049,Minneapolis Distribution Warehouse,Mondelez International (synthetic),,44.6813,-93.2689,distribution_warehouse,5234277
+MDLZ-MFG-0018,Memphis Manufacturing,Mondelez International (synthetic),,35.1796,-89.8389,manufacturing,101108292
+MDLZ-MFG-0019,Minneapolis Manufacturing,Mondelez International (synthetic),,45.1709,-93.1508,manufacturing,275771116
+MDLZ-DC-0050,Charlotte Distribution Warehouse,Mondelez International (synthetic),,35.375,-80.8092,distribution_warehouse,38686919
+MDLZ-DC-0051,Richmond Distribution Warehouse,Mondelez International (synthetic),,37.5775,-77.4984,distribution_warehouse,14208172
+MDLZ-DC-0052,Portland Distribution Warehouse,Mondelez International (synthetic),,45.3971,-122.3792,distribution_warehouse,13658188
+MDLZ-DC-0053,Atlanta Distribution Warehouse,Mondelez International (synthetic),,33.4657,-84.3536,distribution_warehouse,14431530
+MDLZ-OFF-0014,Orlando Office,Mondelez International (synthetic),,28.4103,-81.1445,office,18095325
+MDLZ-MFG-0020,Henderson Manufacturing,Mondelez International (synthetic),,35.8291,-114.9693,manufacturing,176667402
+MDLZ-DC-0054,Richmond Distribution Warehouse,Mondelez International (synthetic),,37.4473,-77.6614,distribution_warehouse,9001808
+MDLZ-MFG-0021,Fair Lawn Manufacturing,Mondelez International (synthetic),,40.6968,-74.3755,manufacturing,87093701
+MDLZ-MFG-0022,Oklahoma City Manufacturing,Mondelez International (synthetic),,35.537,-97.537,manufacturing,113829739
+MDLZ-MFG-0023,Baltimore Manufacturing,Mondelez International (synthetic),,39.4997,-76.8654,manufacturing,274467440
+MDLZ-OFF-0015,Buffalo Office,Mondelez International (synthetic),,42.8375,-78.9455,office,50065848
+MDLZ-DC-0055,East Hanover Distribution Warehouse,Mondelez International (synthetic),,40.6578,-74.0244,distribution_warehouse,11750384
+MDLZ-DC-0056,St. Louis Distribution Warehouse,Mondelez International (synthetic),,38.5046,-90.0254,distribution_warehouse,30319784
+MDLZ-OFF-0016,East Hanover Office,Mondelez International (synthetic),,40.596,-74.0964,office,25903800
+MDLZ-RND-0004,Detroit R And D,Mondelez International (synthetic),,42.1067,-82.9177,r_and_d,92379777
+MDLZ-OFF-0017,Nashville Office,Mondelez International (synthetic),,36.4324,-86.9938,office,33703481
+MDLZ-MFG-0024,Atlanta Manufacturing,Mondelez International (synthetic),,33.9176,-84.6906,manufacturing,217039174
+MDLZ-MFG-0025,Cincinnati Manufacturing,Mondelez International (synthetic),,39.0271,-84.6622,manufacturing,110414874
+MDLZ-OFF-0018,Salt Lake City Office,Mondelez International (synthetic),,40.804,-111.7654,office,16712834
+MDLZ-BAK-0017,Detroit Bakery,Mondelez International (synthetic),,42.5916,-83.0507,bakery,58801235
+MDLZ-OFF-0019,Chicago Office,Mondelez International (synthetic),,41.8485,-87.8595,office,23370610
+MDLZ-DC-0057,Columbus Distribution Warehouse,Mondelez International (synthetic),,39.7597,-82.9754,distribution_warehouse,9751666
+MDLZ-DC-0058,Buffalo Distribution Warehouse,Mondelez International (synthetic),,42.8175,-78.6313,distribution_warehouse,6189097
+MDLZ-DC-0059,Milwaukee Distribution Warehouse,Mondelez International (synthetic),,43.0085,-88.0575,distribution_warehouse,37192861
+MDLZ-MFG-0026,Atlanta Manufacturing,Mondelez International (synthetic),,33.8202,-84.2981,manufacturing,61089470
+MDLZ-DC-0060,Naperville Distribution Warehouse,Mondelez International (synthetic),,41.7282,-88.0988,distribution_warehouse,31159234
+MDLZ-MFG-0027,New Orleans Manufacturing,Mondelez International (synthetic),,29.8301,-90.0972,manufacturing,182284419
+MDLZ-DC-0061,Fair Lawn Distribution Warehouse,Mondelez International (synthetic),,41.0412,-73.8698,distribution_warehouse,14565574
+MDLZ-MFG-0028,New Orleans Manufacturing,Mondelez International (synthetic),,29.732,-90.1737,manufacturing,248751939
+MDLZ-DC-0062,Fresno Distribution Warehouse,Mondelez International (synthetic),,36.6198,-119.9732,distribution_warehouse,9189965
+MDLZ-DC-0063,Naperville Distribution Warehouse,Mondelez International (synthetic),,42.1235,-87.996,distribution_warehouse,18694904
+MDLZ-MFG-0029,Chicago Manufacturing,Mondelez International (synthetic),,41.7445,-87.6776,manufacturing,137616549
+MDLZ-MFG-0030,Jacksonville Manufacturing,Mondelez International (synthetic),,30.173,-81.0533,manufacturing,169787678
+MDLZ-DC-0064,Omaha Distribution Warehouse,Mondelez International (synthetic),,41.053,-95.897,distribution_warehouse,33002543
+MDLZ-DC-0065,St. Louis Distribution Warehouse,Mondelez International (synthetic),,38.9176,-90.6654,distribution_warehouse,6373839
+MDLZ-DC-0066,Milwaukee Distribution Warehouse,Mondelez International (synthetic),,42.8972,-87.7768,distribution_warehouse,11372236
+MDLZ-MFG-0031,Pittsburgh Manufacturing,Mondelez International (synthetic),,40.4911,-79.8929,manufacturing,296830102
+MDLZ-DC-0067,Tampa Distribution Warehouse,Mondelez International (synthetic),,27.9538,-82.4942,distribution_warehouse,22686766
+MDLZ-BAK-0018,Detroit Bakery,Mondelez International (synthetic),,42.1117,-82.9591,bakery,64670782
+MDLZ-DC-0068,Pittsburgh Distribution Warehouse,Mondelez International (synthetic),,40.2358,-79.8036,distribution_warehouse,9751847
+MDLZ-MFG-0032,Philadelphia Manufacturing,Mondelez International (synthetic),,40.1886,-75.3688,manufacturing,202776446
+MDLZ-MFG-0033,Milwaukee Manufacturing,Mondelez International (synthetic),,43.1501,-88.0557,manufacturing,129436113
+MDLZ-DC-0069,Buffalo Distribution Warehouse,Mondelez International (synthetic),,42.7746,-79.3336,distribution_warehouse,9874863
+MDLZ-DC-0070,Deerfield Distribution Warehouse,Mondelez International (synthetic),,42.1734,-88.0056,distribution_warehouse,17639346
+MDLZ-DC-0071,Chicago Distribution Warehouse,Mondelez International (synthetic),,42.1581,-87.7221,distribution_warehouse,60000000
+MDLZ-OFF-0020,Boston Office,Mondelez International (synthetic),,42.1802,-71.066,office,37248321
+MDLZ-DC-0072,Cleveland Distribution Warehouse,Mondelez International (synthetic),,41.3033,-82.0577,distribution_warehouse,5379728
+MDLZ-DC-0073,Columbus Distribution Warehouse,Mondelez International (synthetic),,39.8522,-82.8436,distribution_warehouse,19534130
+MDLZ-DC-0074,Boston Distribution Warehouse,Mondelez International (synthetic),,42.4441,-71.1985,distribution_warehouse,8733993
+MDLZ-DC-0075,Des Moines Distribution Warehouse,Mondelez International (synthetic),,41.9421,-93.8135,distribution_warehouse,10392443
+MDLZ-DC-0076,Houston Distribution Warehouse,Mondelez International (synthetic),,29.91,-95.4079,distribution_warehouse,40045567
+MDLZ-DC-0077,Birmingham Distribution Warehouse,Mondelez International (synthetic),,33.5046,-86.9122,distribution_warehouse,17232145
+MDLZ-DC-0078,Milwaukee Distribution Warehouse,Mondelez International (synthetic),,42.8603,-88.1455,distribution_warehouse,3000000
+MDLZ-RND-0005,St. Louis R And D,Mondelez International (synthetic),,38.5224,-90.2305,r_and_d,84610865
+MDLZ-DC-0079,Charlotte Distribution Warehouse,Mondelez International (synthetic),,35.2329,-80.7258,distribution_warehouse,9804792
+MDLZ-MFG-0034,Orlando Manufacturing,Mondelez International (synthetic),,28.5166,-81.189,manufacturing,113314666
+MDLZ-DC-0080,San Antonio Distribution Warehouse,Mondelez International (synthetic),,29.1858,-98.4908,distribution_warehouse,10892534
+MDLZ-DC-0081,New Orleans Distribution Warehouse,Mondelez International (synthetic),,30.2325,-90.062,distribution_warehouse,34600207
+MDLZ-OFF-0021,Seattle Office,Mondelez International (synthetic),,47.2979,-122.3533,office,26760142
+MDLZ-OFF-0022,Minneapolis Office,Mondelez International (synthetic),,45.2384,-93.0469,office,24016070
+MDLZ-CLD-0001,Dallas Cold Storage,Mondelez International (synthetic),,32.7161,-96.5433,cold_storage,27334890
+MDLZ-DC-0082,Birmingham Distribution Warehouse,Mondelez International (synthetic),,33.5265,-86.9446,distribution_warehouse,29398486
+MDLZ-DC-0083,Cincinnati Distribution Warehouse,Mondelez International (synthetic),,39.0607,-84.3956,distribution_warehouse,8205994
+MDLZ-DC-0084,Kansas City Distribution Warehouse,Mondelez International (synthetic),,39.0523,-94.2609,distribution_warehouse,18758415
+MDLZ-OFF-0023,Des Moines Office,Mondelez International (synthetic),,41.4239,-93.4102,office,61695062
+MDLZ-OFF-0024,Deerfield Office,Mondelez International (synthetic),,42.1499,-88.1121,office,31274696
+MDLZ-DC-0085,Fresno Distribution Warehouse,Mondelez International (synthetic),,36.5775,-119.6825,distribution_warehouse,11751041
+MDLZ-RND-0006,Pittsburgh R And D,Mondelez International (synthetic),,40.2882,-79.8687,r_and_d,137970997
+MDLZ-OFF-0025,Los Angeles Office,Mondelez International (synthetic),,33.9764,-118.5152,office,62647823
+MDLZ-OFF-0026,Phoenix Office,Mondelez International (synthetic),,33.2112,-112.2036,office,73074117
+MDLZ-DC-0086,Fresno Distribution Warehouse,Mondelez International (synthetic),,36.803,-119.7552,distribution_warehouse,60000000
+MDLZ-DC-0087,Milwaukee Distribution Warehouse,Mondelez International (synthetic),,42.7921,-87.9893,distribution_warehouse,15392954
+MDLZ-BAK-0019,Fresno Bakery,Mondelez International (synthetic),,36.5315,-119.6653,bakery,129580593
+MDLZ-DC-0088,Dallas Distribution Warehouse,Mondelez International (synthetic),,32.8522,-96.8762,distribution_warehouse,18062338
+MDLZ-MFG-0035,Jacksonville Manufacturing,Mondelez International (synthetic),,30.3562,-81.7738,manufacturing,274333421
+MDLZ-DC-0089,Memphis Distribution Warehouse,Mondelez International (synthetic),,34.9977,-89.9541,distribution_warehouse,10801882
+MDLZ-OFF-0027,Atlanta Office,Mondelez International (synthetic),,33.7483,-84.3605,office,63972688
+MDLZ-DC-0090,Winchester Distribution Warehouse,Mondelez International (synthetic),,39.0537,-78.335,distribution_warehouse,17173608
+MDLZ-OFF-0028,Philadelphia Office,Mondelez International (synthetic),,39.8518,-75.0955,office,37782286
+MDLZ-DC-0091,Cleveland Distribution Warehouse,Mondelez International (synthetic),,41.6374,-81.6741,distribution_warehouse,35478509
+MDLZ-DC-0092,Orlando Distribution Warehouse,Mondelez International (synthetic),,28.4218,-80.8488,distribution_warehouse,11567942
+MDLZ-DC-0093,Buffalo Distribution Warehouse,Mondelez International (synthetic),,43.0775,-78.8811,distribution_warehouse,10581399
+MDLZ-OFF-0029,Columbus Office,Mondelez International (synthetic),,40.0625,-83.092,office,20785101
+MDLZ-DC-0094,Philadelphia Distribution Warehouse,Mondelez International (synthetic),,39.8659,-75.3833,distribution_warehouse,6173834
+MDLZ-BAK-0020,Pittsburgh Bakery,Mondelez International (synthetic),,40.5512,-80.2351,bakery,42125893
+MDLZ-MFG-0036,St. Louis Manufacturing,Mondelez International (synthetic),,38.5244,-90.483,manufacturing,101012236
+MDLZ-MFG-0037,Dallas Manufacturing,Mondelez International (synthetic),,32.7745,-96.9213,manufacturing,50000000
+MDLZ-DC-0095,Nashville Distribution Warehouse,Mondelez International (synthetic),,36.0639,-86.4585,distribution_warehouse,6466987
+MDLZ-OFF-0030,Oklahoma City Office,Mondelez International (synthetic),,35.1969,-97.4747,office,27200565
+MDLZ-OFF-0031,Baltimore Office,Mondelez International (synthetic),,39.354,-76.2827,office,100000000
+MDLZ-OFF-0032,Grand Rapids Office,Mondelez International (synthetic),,43.3522,-85.7337,office,16069269
+MDLZ-DC-0096,Deerfield Distribution Warehouse,Mondelez International (synthetic),,42.3691,-88.0595,distribution_warehouse,11118252
+MDLZ-BAK-0021,Boston Bakery,Mondelez International (synthetic),,42.1196,-71.2474,bakery,72884684
+MDLZ-BAK-0022,Deerfield Bakery,Mondelez International (synthetic),,42.2399,-87.6532,bakery,35629285
+MDLZ-BAK-0023,Memphis Bakery,Mondelez International (synthetic),,35.4068,-89.9048,bakery,46385162
+MDLZ-DC-0097,Richmond Distribution Warehouse,Mondelez International (synthetic),,37.6865,-77.2752,distribution_warehouse,10860201
+MDLZ-DC-0098,East Hanover Distribution Warehouse,Mondelez International (synthetic),,40.8835,-74.4423,distribution_warehouse,7425410
+MDLZ-MFG-0038,Henderson Manufacturing,Mondelez International (synthetic),,35.8169,-115.2697,manufacturing,250769335
+MDLZ-DC-0099,Minneapolis Distribution Warehouse,Mondelez International (synthetic),,45.1183,-93.1299,distribution_warehouse,16131228
+MDLZ-OFF-0033,Phoenix Office,Mondelez International (synthetic),,33.4374,-112.5338,office,51703688
+MDLZ-RND-0007,East Hanover R And D,Mondelez International (synthetic),,40.748,-74.6026,r_and_d,80222556
+MDLZ-DC-0100,Naperville Distribution Warehouse,Mondelez International (synthetic),,41.9023,-87.8676,distribution_warehouse,36817471
+MDLZ-MFG-0039,Pittsburgh Manufacturing,Mondelez International (synthetic),,40.3127,-80.2056,manufacturing,174490318
+MDLZ-OFF-0034,Richmond Office,Mondelez International (synthetic),,37.4319,-77.5053,office,29026518
+MDLZ-DC-0101,Portland Distribution Warehouse,Mondelez International (synthetic),,45.5793,-122.2844,distribution_warehouse,35238588
+MDLZ-MFG-0040,Deerfield Manufacturing,Mondelez International (synthetic),,42.4288,-87.7746,manufacturing,123136629
+MDLZ-MFG-0041,Atlanta Manufacturing,Mondelez International (synthetic),,33.8498,-84.1263,manufacturing,435226716
+MDLZ-MFG-0042,Memphis Manufacturing,Mondelez International (synthetic),,35.1737,-90.1043,manufacturing,217443995
+MDLZ-DC-0102,Milwaukee Distribution Warehouse,Mondelez International (synthetic),,42.7941,-87.96,distribution_warehouse,15703248
+MDLZ-MFG-0043,East Hanover Manufacturing,Mondelez International (synthetic),,40.6448,-74.8542,manufacturing,152907820
+MDLZ-DC-0103,Kansas City Distribution Warehouse,Mondelez International (synthetic),,39.2221,-94.7591,distribution_warehouse,17375386
+MDLZ-DC-0104,Cleveland Distribution Warehouse,Mondelez International (synthetic),,41.4851,-81.9431,distribution_warehouse,25976661
+MDLZ-DC-0105,San Francisco Distribution Warehouse,Mondelez International (synthetic),,37.8301,-122.3824,distribution_warehouse,23259137
+MDLZ-CLD-0002,Philadelphia Cold Storage,Mondelez International (synthetic),,40.0012,-75.3343,cold_storage,31000125
+MDLZ-MFG-0044,Nashville Manufacturing,Mondelez International (synthetic),,35.966,-86.7028,manufacturing,112968504
+MDLZ-DC-0106,Philadelphia Distribution Warehouse,Mondelez International (synthetic),,39.6727,-75.127,distribution_warehouse,4090042
+MDLZ-DC-0107,Cincinnati Distribution Warehouse,Mondelez International (synthetic),,39.1214,-84.3317,distribution_warehouse,10046814
+MDLZ-MFG-0045,St. Louis Manufacturing,Mondelez International (synthetic),,38.6608,-90.2965,manufacturing,97837165
+MDLZ-MFG-0046,Seattle Manufacturing,Mondelez International (synthetic),,47.8644,-122.1774,manufacturing,343160618
+MDLZ-DC-0108,Des Moines Distribution Warehouse,Mondelez International (synthetic),,41.7311,-93.8533,distribution_warehouse,9499979
+MDLZ-DC-0109,Los Angeles Distribution Warehouse,Mondelez International (synthetic),,34.1538,-118.1142,distribution_warehouse,13452577
+MDLZ-DC-0110,Detroit Distribution Warehouse,Mondelez International (synthetic),,42.0291,-82.7804,distribution_warehouse,10983332
+MDLZ-DC-0111,Miami Distribution Warehouse,Mondelez International (synthetic),,25.8129,-79.9075,distribution_warehouse,41336589
+MDLZ-OFF-0035,Phoenix Office,Mondelez International (synthetic),,33.6312,-112.0533,office,14941141
+MDLZ-DC-0112,Salt Lake City Distribution Warehouse,Mondelez International (synthetic),,41.0345,-111.9498,distribution_warehouse,12044787
+MDLZ-DC-0113,Las Vegas Distribution Warehouse,Mondelez International (synthetic),,36.143,-115.0645,distribution_warehouse,7986346
+MDLZ-MFG-0047,Detroit Manufacturing,Mondelez International (synthetic),,42.2815,-82.8761,manufacturing,263017026
+MDLZ-MFG-0048,Minneapolis Manufacturing,Mondelez International (synthetic),,44.8355,-93.087,manufacturing,298137412
+MDLZ-DC-0114,Milwaukee Distribution Warehouse,Mondelez International (synthetic),,43.073,-87.7023,distribution_warehouse,5908085
+MDLZ-MFG-0049,Kansas City Manufacturing,Mondelez International (synthetic),,39.2748,-94.6558,manufacturing,143074318
+MDLZ-DC-0115,Winchester Distribution Warehouse,Mondelez International (synthetic),,39.0192,-78.365,distribution_warehouse,8521895
+MDLZ-MFG-0050,St. Louis Manufacturing,Mondelez International (synthetic),,38.4798,-90.2467,manufacturing,410961462
+MDLZ-DC-0116,St. Louis Distribution Warehouse,Mondelez International (synthetic),,38.5801,-89.9033,distribution_warehouse,11975754
+MDLZ-DC-0117,Denver Distribution Warehouse,Mondelez International (synthetic),,39.7033,-105.0072,distribution_warehouse,12706451
+MDLZ-DC-0118,Portland Distribution Warehouse,Mondelez International (synthetic),,45.59,-122.5623,distribution_warehouse,46373025
+MDLZ-DC-0119,Fair Lawn Distribution Warehouse,Mondelez International (synthetic),,40.9521,-74.3437,distribution_warehouse,29814046
+MDLZ-OFF-0036,San Antonio Office,Mondelez International (synthetic),,29.4441,-98.5666,office,35230823
+MDLZ-DC-0120,Seattle Distribution Warehouse,Mondelez International (synthetic),,47.6137,-122.1624,distribution_warehouse,6354371
+MDLZ-MFG-0051,Detroit Manufacturing,Mondelez International (synthetic),,42.2665,-82.9971,manufacturing,98970489
+MDLZ-MFG-0052,Charlotte Manufacturing,Mondelez International (synthetic),,35.4675,-80.6216,manufacturing,51327379
+MDLZ-DC-0121,Salt Lake City Distribution Warehouse,Mondelez International (synthetic),,40.7694,-111.6246,distribution_warehouse,8040661
+MDLZ-DC-0122,Los Angeles Distribution Warehouse,Mondelez International (synthetic),,34.1317,-118.3045,distribution_warehouse,19893659
+MDLZ-DC-0123,East Hanover Distribution Warehouse,Mondelez International (synthetic),,40.4965,-74.3992,distribution_warehouse,11026977
+MDLZ-DC-0124,Des Moines Distribution Warehouse,Mondelez International (synthetic),,41.3165,-93.5943,distribution_warehouse,20417119
+MDLZ-MFG-0053,Tampa Manufacturing,Mondelez International (synthetic),,27.965,-82.7484,manufacturing,174070449
+MDLZ-BAK-0024,Milwaukee Bakery,Mondelez International (synthetic),,42.8657,-87.8925,bakery,31637741
+MDLZ-OFF-0037,Jacksonville Office,Mondelez International (synthetic),,30.1935,-81.8663,office,25135403
+MDLZ-DC-0125,Chicago Distribution Warehouse,Mondelez International (synthetic),,41.8195,-87.7908,distribution_warehouse,16817527
+MDLZ-DC-0126,Chicago Distribution Warehouse,Mondelez International (synthetic),,41.7518,-87.6399,distribution_warehouse,50450000
+MDLZ-DC-0127,Chicago Distribution Warehouse,Mondelez International (synthetic),,41.9801,-87.3733,distribution_warehouse,4425142
+MDLZ-OFF-0038,Louisville Office,Mondelez International (synthetic),,38.0675,-85.701,office,52099595
+MDLZ-DC-0128,Des Moines Distribution Warehouse,Mondelez International (synthetic),,41.4912,-93.7059,distribution_warehouse,7833090
+MDLZ-BAK-0025,Winchester Bakery,Mondelez International (synthetic),,39.2499,-78.1276,bakery,35215572
+MDLZ-DC-0129,Louisville Distribution Warehouse,Mondelez International (synthetic),,38.4507,-85.6894,distribution_warehouse,22109414
+MDLZ-DC-0130,St. Louis Distribution Warehouse,Mondelez International (synthetic),,38.5397,-90.2148,distribution_warehouse,11460582
+MDLZ-DC-0131,Los Angeles Distribution Warehouse,Mondelez International (synthetic),,34.2035,-118.5323,distribution_warehouse,6258464
+MDLZ-DC-0132,Chicago Distribution Warehouse,Mondelez International (synthetic),,42.0683,-87.4634,distribution_warehouse,11207575
+MDLZ-DC-0133,San Francisco Distribution Warehouse,Mondelez International (synthetic),,37.5587,-122.293,distribution_warehouse,8284897
+MDLZ-DC-0134,Richmond Distribution Warehouse,Mondelez International (synthetic),,37.3103,-77.0117,distribution_warehouse,6127113
+MDLZ-OFF-0039,Las Vegas Office,Mondelez International (synthetic),,36.2966,-115.2111,office,53240512
+MDLZ-OFF-0040,Des Moines Office,Mondelez International (synthetic),,41.4554,-93.9335,office,23952033
+MDLZ-DC-0135,Philadelphia Distribution Warehouse,Mondelez International (synthetic),,39.7845,-75.333,distribution_warehouse,18635153
+MDLZ-DC-0136,Naperville Distribution Warehouse,Mondelez International (synthetic),,41.8663,-87.6734,distribution_warehouse,14243692
+MDLZ-OFF-0041,Chicago Office,Mondelez International (synthetic),,41.9617,-87.5804,office,25367720
+MDLZ-DC-0137,San Antonio Distribution Warehouse,Mondelez International (synthetic),,29.455,-98.531,distribution_warehouse,13972363
+MDLZ-OFF-0042,Phoenix Office,Mondelez International (synthetic),,33.3699,-111.8763,office,79760222
+MDLZ-DC-0138,Des Moines Distribution Warehouse,Mondelez International (synthetic),,41.6725,-93.4189,distribution_warehouse,10488619
+MDLZ-DC-0139,St. Louis Distribution Warehouse,Mondelez International (synthetic),,38.5281,-90.2703,distribution_warehouse,45198263
+MDLZ-DC-0140,Nashville Distribution Warehouse,Mondelez International (synthetic),,36.0624,-86.4424,distribution_warehouse,19337333
+MDLZ-DC-0141,Henderson Distribution Warehouse,Mondelez International (synthetic),,35.9104,-114.7605,distribution_warehouse,12368069
+MDLZ-OFF-0043,Phoenix Office,Mondelez International (synthetic),,33.0643,-112.1634,office,34929531
+MDLZ-DC-0142,Atlanta Distribution Warehouse,Mondelez International (synthetic),,33.6713,-84.6452,distribution_warehouse,4114348
+MDLZ-DC-0143,East Hanover Distribution Warehouse,Mondelez International (synthetic),,40.9879,-74.6936,distribution_warehouse,14093151
+MDLZ-BAK-0026,San Francisco Bakery,Mondelez International (synthetic),,37.6557,-122.29,bakery,84349741
+MDLZ-MFG-0054,Memphis Manufacturing,Mondelez International (synthetic),,35.0164,-89.9929,manufacturing,300470292
+MDLZ-MFG-0055,Memphis Manufacturing,Mondelez International (synthetic),,35.2072,-89.8552,manufacturing,155108384
+MDLZ-OFF-0044,Las Vegas Office,Mondelez International (synthetic),,36.2855,-115.3855,office,42994768
+MDLZ-DC-0144,San Antonio Distribution Warehouse,Mondelez International (synthetic),,29.5178,-98.5303,distribution_warehouse,9118848
+MDLZ-DC-0145,Cincinnati Distribution Warehouse,Mondelez International (synthetic),,39.1639,-84.5093,distribution_warehouse,21699098
+MDLZ-DC-0146,Grand Rapids Distribution Warehouse,Mondelez International (synthetic),,42.8001,-85.7636,distribution_warehouse,12595622
+MDLZ-OFF-0045,Dallas Office,Mondelez International (synthetic),,32.9255,-96.7353,office,24164745
+MDLZ-DC-0147,San Francisco Distribution Warehouse,Mondelez International (synthetic),,37.7944,-122.4489,distribution_warehouse,12411366
+MDLZ-DC-0148,Atlanta Distribution Warehouse,Mondelez International (synthetic),,33.8475,-84.2218,distribution_warehouse,14048911
+MDLZ-MFG-0056,Pittsburgh Manufacturing,Mondelez International (synthetic),,40.5954,-79.5303,manufacturing,351754146
+MDLZ-DC-0149,Nashville Distribution Warehouse,Mondelez International (synthetic),,35.7149,-86.8085,distribution_warehouse,6990570
+MDLZ-MFG-0057,Philadelphia Manufacturing,Mondelez International (synthetic),,40.0604,-75.0131,manufacturing,150051972
+MDLZ-DC-0150,Omaha Distribution Warehouse,Mondelez International (synthetic),,41.1202,-95.665,distribution_warehouse,15814320
+MDLZ-OFF-0046,Los Angeles Office,Mondelez International (synthetic),,33.8107,-118.0023,office,38582841
+MDLZ-DC-0151,Fair Lawn Distribution Warehouse,Mondelez International (synthetic),,40.9705,-74.3358,distribution_warehouse,5316605
+MDLZ-DC-0152,Chicago Distribution Warehouse,Mondelez International (synthetic),,41.6792,-87.5958,distribution_warehouse,5924885
+MDLZ-BAK-0027,Deerfield Bakery,Mondelez International (synthetic),,42.1847,-87.7894,bakery,20000000
+MDLZ-DC-0153,Birmingham Distribution Warehouse,Mondelez International (synthetic),,33.4775,-86.809,distribution_warehouse,46955864
+MDLZ-DC-0154,Los Angeles Distribution Warehouse,Mondelez International (synthetic),,34.1109,-118.6373,distribution_warehouse,22320164
+MDLZ-DC-0155,Salinas Distribution Warehouse,Mondelez International (synthetic),,36.7793,-121.6738,distribution_warehouse,3000000
+MDLZ-BAK-0028,New Orleans Bakery,Mondelez International (synthetic),,29.7751,-90.0664,bakery,22297067
+MDLZ-OFF-0047,Grand Rapids Office,Mondelez International (synthetic),,42.9304,-85.4291,office,45875155
+MDLZ-DC-0156,Birmingham Distribution Warehouse,Mondelez International (synthetic),,33.4945,-86.7283,distribution_warehouse,9420006
+MDLZ-MFG-0058,St. Louis Manufacturing,Mondelez International (synthetic),,38.8181,-90.2668,manufacturing,96104777

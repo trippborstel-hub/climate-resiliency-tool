@@ -1,0 +1,10 @@
+site_id,name,company,address,lat,lon,asset_type,replacement_value_usd
+MIA-01,Miami HQ,Example Corp,,25.7617,-80.1918,office,45000000
+HOU-01,Houston Plant,Example Corp,,29.7604,-95.3698,manufacturing,120000000
+SF-01,San Francisco Office,Example Corp,,37.7749,-122.4194,office,30000000
+NOLA-01,New Orleans Warehouse,Example Corp,,29.9511,-90.0715,warehouse,18000000
+PHX-01,Phoenix Distribution,Example Corp,,33.4484,-112.0740,warehouse,22000000
+BOS-01,Boston R&D,Peer Inc,,42.3601,-71.0589,r_and_d,60000000
+SEA-01,Seattle Data Center,Peer Inc,,47.6062,-122.3321,data_center,85000000
+DC-01,DC Office,Peer Inc,"1600 Pennsylvania Ave NW, Washington, DC 20500",,,office,40000000
+CHI-01,Chicago Hub,Peer Inc,"233 S Wacker Dr, Chicago, IL 60606",,,office,55000000
